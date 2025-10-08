@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <h1>Simple Calculator</h1>
+    
+    <form action="/calculate" method="POST">
+        <div>
+            <label>First Number:</label>
+            <input type="number" name="num1" value="<%= num1 %>" required>
+        </div>
+        <br>
+       
+        
+        <div>
+            <label>Operation:</label>
+            <select name="operation">
+                <option value="add">+ Add</option>
+                <option value="subtract">- Subtract</option>
+                <option value="multiply">* Multiply</option>
+                <option value="divide">/ Divide</option>
+            </select>
+        </div>
+        
+        <br>
+        
+        <div>
+            <label>Second Number:</label>
+            <input type="number" name="num2" value="<%= num2 %>" required>
+        </div>
+        <br>
+        
+        
+        <button type="submit">Calculate</button>
+    </form>
+    
+    <% if (result !== null) { %>
+        <div>
+            <h3>Result: <%= result %></h3>
+        </div>
+    <% } %>
+</body>
+</html>
